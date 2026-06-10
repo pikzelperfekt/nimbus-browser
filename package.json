@@ -1,0 +1,34 @@
+{
+  "name": "nimbus-browser",
+  "productName": "NimbusNet",
+  "version": "1.0.0",
+  "description": "A native macOS browser for NimbusNet — your own internet.",
+  "author": "Josi",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "app:dir": "electron-builder --dir",
+    "app:build": "electron-builder --mac"
+  },
+  "devDependencies": {
+    "electron": "^32.3.3",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "net.nimbus.browser",
+    "productName": "NimbusNet",
+    "directories": {
+      "output": "dist-app"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "build/**"
+    ],
+    "mac": {
+      "category": "public.app-category.utilities",
+      "icon": "build/icon.icns",
+      "target": "dmg"
+    }
+  }
+}
